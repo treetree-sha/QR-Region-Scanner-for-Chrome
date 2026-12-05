@@ -17,10 +17,22 @@
 
 ## 安装步骤（Chrome 浏览器）
 
-1. 打开 Chrome 浏览器，在地址栏输入 `chrome://extensions/` 并回车。
-2. 打开右上角的 **开发者模式（Developer mode）** 开关。
-3. 点击左上角的 **加载已解压的扩展程序（Load unpacked）**。
-4. 选择本项目文件夹（`git clone` 或下载解压后的根目录）。
+### 方式一：通过 `.crx` 文件安装（快捷）
+
+1. 下载本仓库根目录中的 [`QRscaner.crx`](./QRscaner.crx) 文件到本地。
+2. 打开 Chrome 浏览器，在地址栏输入 `chrome://extensions/` 并回车。
+3. 打开右上角的 **开发者模式（Developer mode）** 开关。
+4. 将下载好的 `QRscaner.crx` 文件直接**拖拽**到扩展程序管理页面中，在弹出的确认窗口里点击 **添加扩展程序（Add extension）**。
+5. 建议点击地址栏右侧的「扩展程序（拼图图标）」，将 **框选扫码 - QR Region Scanner** 固定（Pin）到工具栏。
+
+> **提示**：部分 Windows / macOS 正式版 Chrome 可能会拦截或重启后停用非 Chrome 应用商店来源的 `.crx` 安装包（如提示「无法从该网站添加应用、扩展程序和用户脚本」或「程序包无效」）。如遇到此限制，可将 `QRscaner.crx` 后缀改为 `.zip` 后解压，或直接下载源码按下方 **方式二** 加载。
+
+### 方式二：加载已解压的扩展程序（源码安装，全版本兼容）
+
+1. 将本仓库下载并解压到本地（或执行 `git clone`）。
+2. 打开 Chrome 浏览器，在地址栏输入 `chrome://extensions/` 并回车。
+3. 打开右上角的 **开发者模式（Developer mode）** 开关。
+4. 点击左上角的 **加载已解压的扩展程序（Load unpacked）**，选择本项目根目录。
 5. 建议点击地址栏右侧的「扩展程序（拼图图标）」，将 **框选扫码 - QR Region Scanner** 固定（Pin）到工具栏，方便随时点击。
 
 ## 使用方法
@@ -48,5 +60,6 @@ QRscaner/
 ├── icons/                 # 扩展图标（16 / 32 / 48 / 128 px）
 ├── tests/
 │   └── test-page.html     # 离线测试页（包含多种常见与高难度二维码样例）
+├── QRscaner.crx           # 已打包的 Chrome 扩展安装包
 └── README.md              # 使用说明
 ```

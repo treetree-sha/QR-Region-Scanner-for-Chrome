@@ -11,3 +11,6 @@ desktop.ini
 *.log
 *.tmp
 node_modules/
+
+# Extension signing private keys (NEVER commit)
+*.pem
